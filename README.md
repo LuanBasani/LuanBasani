@@ -44,14 +44,14 @@ Atualmente atuo como **estagiário de TI e suporte técnico na StarWayne Tecnolo
 
 ## 🚀 Projetos em Destaque
 
-🔹 **[gerenciamento-estoque](https://github.com/LuanBasani/gerenciamento-estoque)** — Sistema de controle de materiais e ativos patrimoniais para o SENAI-SP (Java + Spring Boot + PostgreSQL)  
+🔹 **[TriaSus](https://github.com/larissavlima7-cmd/TriaSus)** — Plataforma de pré-triagem e qualificação documental para encaminhamentos nas UBSs de Americana. **Minha parte:** painel web em Angular e integração com o app mobile (Java + Spring Boot + Angular + Flutter + PostgreSQL)  
+🔹 **[EAM Control](https://github.com/LuanBasani/EAM-SENAI)** — Gestão de manutenção e chamados internos do INTEGRA SENAI 2026, projeto em grupo (Next.js + React + TypeScript + Prisma)  
+🔹 **[gerenciamento-estoque](https://github.com/LuanBasani/gerenciamento-estoque)** — Controle de materiais e ativos patrimoniais para o SENAI-SP (Java + Spring Boot + PostgreSQL)  
 🔹 **[EcoTrack](https://github.com/LuanBasani/EcoTrack)** — App mobile de hábitos sustentáveis com dashboard e pontuação ecológica (Flutter + Dart + Provider)  
-🔹 **[Evento-Check](https://github.com/LuanBasani/Evento-Check)** — Sistema de credenciamento de eventos com validação em tempo real (HTML + CSS + JavaScript)  
-🔹 **[Mini-Steam-CRUD](https://github.com/LuanBasani/Mini-Steam-CRUD)** — CRUD via terminal para biblioteca de jogos e wishlist estilo Steam (Python)  
-🔹 **[Sistema-de-Controle-de-Quitanda](https://github.com/LuanBasani/Sistema-de-Controle-de-Quitanda)** — Aplicação web MVC para controle de estoque e vendas, documentada com ISO/IEC/IEEE 29148:2018 (JavaScript)
- 
 🔹 **[BonVoyage](https://github.com/LuanBasani/BonVoyage)** — Gestão de passagens aéreas, projeto em grupo (HTML)  
-🔹 **[LifeHub](https://github.com/LuanBasani/LifeHub)** — Guia de descarte correto de resíduos e pontos sustentáveis, projeto em grupo (HTML + CSS)
+🔹 **[LifeHub](https://github.com/LuanBasani/LifeHub)** — Guia de descarte correto com busca de resíduos e pontos de coleta, projeto em grupo (HTML + CSS + JavaScript)
+
+<sub>Exercícios e estudos: [Evento-Check](https://github.com/LuanBasani/Evento-Check), [Mini-Steam-CRUD](https://github.com/LuanBasani/Mini-Steam-CRUD) e [Sistema-de-Controle-de-Quitanda](https://github.com/LuanBasani/Sistema-de-Controle-de-Quitanda).</sub>
 
 ➡️ Veja todos os projetos com detalhes no meu **[portfólio](https://luanbasani.github.io/projetos.html)** ou nos repositórios abaixo.
 
@@ -82,11 +82,11 @@ Atualmente atuo como **estagiário de TI e suporte técnico na StarWayne Tecnolo
 <div align="center">
   <table>
     <tr>
-      <td align="center"><b>Linguagens</b><br><img src="https://skillicons.dev/icons?i=python,java,js,html,css" /></td>
-      <td align="center"><b>Backend</b><br><img src="https://skillicons.dev/icons?i=nodejs,spring,postgresql" /></td>
+      <td align="center"><b>Linguagens</b><br><img src="https://skillicons.dev/icons?i=java,python,js,ts,php,dart,html,css" /></td>
+      <td align="center"><b>Backend</b><br><img src="https://skillicons.dev/icons?i=spring,nodejs,postgresql,prisma" /></td>
     </tr>
     <tr>
-      <td align="center"><b>Mobile & Frameworks</b><br><img src="https://skillicons.dev/icons?i=flutter" /></td>
+      <td align="center"><b>Mobile & Frameworks</b><br><img src="https://skillicons.dev/icons?i=flutter,angular,nextjs,react" /></td>
       <td align="center"><b>Ferramentas</b><br><img src="https://skillicons.dev/icons?i=git,github,vscode" /></td>
     </tr>
   </table>
