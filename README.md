@@ -9,7 +9,8 @@
 <p align="center">
   🎓 Técnico em Desenvolvimento de Sistemas — SENAI Americana <br>
   💻 Focado em Back-End | Explorando Full Stack e Mobile <br>
-  📍 Americana, SP — Buscando primeiro estágio
+  💼 Estagiário de TI na StarWayne Tecnologia<br>
+  📍 Americana, SP — Aberto a oportunidades em desenvolvimento
 </p>
 
 <p align="center">
@@ -37,7 +38,7 @@ Sou estudante do técnico em **Desenvolvimento de Sistemas** no SENAI Americana.
 Durante minha formação construí projetos reais usando Java, Python, JavaScript e Flutter para aplicar na prática o que aprendo.
  
 Tenho interesse em **back-end**, **APIs REST** e **arquitetura de software**.  
-Busco minha primeira oportunidade como estagiário para crescer junto a um time experiente.
+Atualmente atuo como **estagiário de TI e suporte técnico na StarWayne Tecnologia** e busco minha oportunidade na área de desenvolvimento para crescer junto a um time experiente.
 
 ---
 
@@ -93,9 +94,17 @@ Busco minha primeira oportunidade como estagiário para crescer junto a um time 
 
 ---
 
+## 💼 Experiência e certificações
+
+- **Estagiário de TI / Suporte Técnico** — StarWayne Tecnologia (jul. 2026 – atual)
+- Certificações: Python (SENAI e Fundação Bradesco), POO (Fundação Bradesco), Git e GitHub (DIO), HTML5 e CSS3 (DIO), IAs Generativas aplicadas à programação (SENAI), Excel (SENAI) e Gemini Academy (Google)
+- Ideathon Green Tech da FERAM, representando o SENAI Americana
+
+---
+
 ## 🎯 Objetivo
 
-Conquistar minha primeira oportunidade na área de desenvolvimento para aplicar meus conhecimentos e continuar evoluindo como profissional.
+Atuar como desenvolvedor back-end, aplicando meus conhecimentos e continuando a evoluir como profissional.
 
 ---
 
