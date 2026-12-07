@@ -12,6 +12,11 @@
   📍 Americana, SP — Buscando primeiro estágio
 </p>
 
+<p align="center">
+  <a href="https://luanbasani.github.io/"><img src="https://img.shields.io/badge/Meu_Portf%C3%B3lio-8B5E3C?style=for-the-badge&logo=githubpages&logoColor=fff"/></a>
+  <a href="https://www.linkedin.com/in/luanbasani/"><img src="https://img.shields.io/badge/LinkedIn-123845?style=for-the-badge&logo=linkedin&logoColor=fff"/></a>
+</p>
+
 
 ---
 
@@ -44,7 +49,10 @@ Busco minha primeira oportunidade como estagiário para crescer junto a um time 
 🔹 **[Mini-Steam-CRUD](https://github.com/LuanBasani/Mini-Steam-CRUD)** — CRUD via terminal para biblioteca de jogos e wishlist estilo Steam (Python)  
 🔹 **[Sistema-de-Controle-de-Quitanda](https://github.com/LuanBasani/Sistema-de-Controle-de-Quitanda)** — Aplicação web MVC para controle de estoque e vendas, documentada com ISO/IEC/IEEE 29148:2018 (JavaScript)
  
-➡️ Veja mais nos meus repositórios abaixo.
+🔹 **[BonVoyage](https://github.com/LuanBasani/BonVoyage)** — Gestão de passagens aéreas, projeto em grupo (HTML)  
+🔹 **[LifeHub](https://github.com/LuanBasani/LifeHub)** — Guia de descarte correto de resíduos e pontos sustentáveis, projeto em grupo (HTML + CSS)
+
+➡️ Veja todos os projetos com detalhes no meu **[portfólio](https://luanbasani.github.io/projetos.html)** ou nos repositórios abaixo.
 
 ---
 
@@ -102,6 +110,7 @@ Conquistar minha primeira oportunidade na área de desenvolvimento para aplicar 
 
 ## 📫 Contato
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-123845?style=for-the-badge&logo=githubpages&logoColor=fff)](https://luanbasani.github.io/)
 [![Gmail](https://img.shields.io/badge/Gmail-123845?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:luanbasani@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-123845?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/luanbasani/?next=%2F)
 [![Discord](https://img.shields.io/badge/Discord-123845?style=for-the-badge&logo=discord&logoColor=fff)](#)
